@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adminlogin</title>
+     
+    <link href="https://fonts.googleapis.com/css2?family=Kavivanar&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+</head>
+<style>
+    html, body {
+     height: 100%;
+     overflow: hidden;
+     font-family: Arial, sans-serif;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     color: white;
+   }
+   .bg-image{
+       background-image: url(images/admin-login.jpg);
+       width: 100vw;
+       height:100vh;
+       position: fixed;
+       top: 0;left: 0;
+       z-index: -1;
+   }  
+   	#login-content{	
+           display: flex;
+           align-items: center;
+           justify-content: center; 
+        padding: 30px 40px;
+        border: 1px solid gray;
+        border-radius: 10px;
+width:300px;
+font-size: 25px;
+background-color:rgba(255, 255, 255, 0.219);  
+}
+ h2{
+       font-family: 'Kavivanar', cursive;
+       font-size: 50px;
+       text-align: center;
+       margin-bottom: 0px;
+    }
+    .group{
+       font-size: 130px;
+      padding-left: 125px;
+    }
+    .icon-span{
+       display: flex;
+    }
+    .icon{
+       width: 50px;
+       height: 41px;
+       border-radius: 5px;
+       background-color: rgba(24, 24, 24, 0.252);
+       display: flex;
+       align-items: center;
+       justify-content: center;
+    }
+    input{
+       height: 35px;
+       width: 200px;
+       padding-left: 15px;
+       font-size: 15px;
+       outline: none;
+       margin-bottom: 20px;
+       border-radius: 5px;
+    }
+    .login{
+       font-family: 'Kavivanar', cursive;
+       width: 100%;
+       font-size: 25px;
+       height: 45px;  
+       background-color: #ffffffa4;
+       cursor: pointer;      
+    }
+    .login:hover{
+        background-color: #fff;
+    }
+</style>
+<body>
+    <div class="bg-image"></div>
+    <div>
+  <h2>ADMIN LOGIN</h2>
+  <span class="material-symbols-outlined group " >groups</span>
+ <div id="login-content">
+<form action="adminservlet" method="post">
+ <input type="hidden" name="role" value="admin">
+<div class="icon-span"> <span class="material-symbols-outlined icon" >person</span>
+<input type="text" name="username" placeholder="Username" ></div>
+ <div class="icon-span"><span class="material-symbols-outlined icon" >lock</span>
+<input id="pass" type="password" name="password" placeholder="Password" required></div>
+ <p style="font-size: 13px;margin-top: 0px;padding-top: 0px;" id="demo"></p>
+ <input id="submit"  type="submit" value="LOGIN" class="login">
+</form>
+</div>
+ </div>
+</body>
+</html>
